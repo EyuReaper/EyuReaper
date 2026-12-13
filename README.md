@@ -87,6 +87,16 @@ I'm a passionate full-stack developer dedicated to crafting elegant, responsive,
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=EyuReaper&theme=dracula&hide_border=true&background=1c1917&stroke=14b8a6&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="Streak Stats" />
 </div>
 
+<div align="center">
+  <a href="https://gh-stats.com">
+    <img width="420" src="https://gh-stats.com/api/EyuReaper?widgets=focus" alt="EyuReaper's recent focus" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EyuReaper&theme=dracula&hide_border=true&background=1c1917&stroke=14b8a6&ring=14b8a6&fire=14b8a6&currStreakNum=ffffff&currStreakLabel=14b8a6&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="Streak Stats" />
+</div>
+
 ---
 
 ### Dynamic Quotes
